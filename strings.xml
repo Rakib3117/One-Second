@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OneSec</string>
+    <string name="accessibility_service_description">OneSec uses accessibility to detect when you open distracting apps and show a mindfulness pause. No data is sent off-device.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_schedule">Schedule</string>
+</resources>

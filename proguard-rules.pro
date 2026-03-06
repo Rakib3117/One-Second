@@ -1,0 +1,2 @@
+-keep class com.focusapp.onesec.data.** { *; }
+-keepattributes *Annotation*
